@@ -24,31 +24,42 @@ const projects = [
       summary: '시맨틱 태그로 구조를 잡고 CSS 로 꾸민 첫 번째 페이지입니다.',
       learn: 'HTML 구조와 CSS 선택자',
       url: 'https://mochanaru.github.io/2026_HTML_profile/' },
+
    {  date: '2026.10', tech: 'HTML, CSS, JavaScript',
       title: '카페 랜딩 페이지', type: '웹사이트',
       summary: '가상 카페의 오픈 안내 페이지입니다. 메뉴 가격표와 신청 폼이 있습니다.',
       learn: '섹션 구성, 앵커 메뉴',
       url: 'https://mochanaru.github.io/2026_HTML_Assignment01/' },
+
    {  date: '2026.10', tech: 'HTML, CSS, JavaScript',
       title: '숫자 맞추기 게임', type: '게임',
       summary: '1, 부터 100사이의 숫자를 5번의 기회 안에 맞히는 게임입니다.',
       learn: 'Math.random, 입력값 읽기, 남은 기회 관리',
       url: 'https://mochanaru.github.io/' },
+
    {  date: '2026.10', tech: 'HTML, CSS, JavaScript',
       title: 'Todo-List', type: '앱',
       summary: '할 일을 입력해 추가하고, 남은 개수를 보며 완료 항목을 지웁니다.',
       learn: '배열로 목록 관리, 항목 삭제',
       url: 'https://mochanaru.github.io/2026_HTML_ToDoList/' },
+
    {  date: '2026.10', tech: 'HTML, CSS, JavaScript',
       title: '퀴즈 게임', type: '게임',
       summary: '객체 배열로 만든 문제판으로 4 지선다 문제를 풀고 정답을 확인합니다.',
       learn: '객체 배열, 반복문, 정답 비교',
       url: 'https://mochanaru.github.io/' },
+
    {  date: '2026.10', tech: 'HTML, CSS, JavaScript',
       title: '카페 키오스크', type: '앱',
       summary: '메뉴를 눌러 주문을 담고 총 수량과 결제금액을 확인합니다.',
       learn: '장바구니 배열, 합계 계산, localStorage 저장',
-      url: 'https://mochanaru.github.io/' }
+      url: 'https://mochanaru.github.io/' },
+
+   {  date: '2026.11', tech: 'HTML, CSS, JavaScript',
+      title: '행맨', type: '게임',
+      summary: '영어 단어를 맞히는 게임입니다. 틀릴 때마다 그림이 완성됩니다.',
+      learn: 'canvas, 단어 배열, 정답 비교',
+      url: 'https://mochanaru.github.io/2026_HTML_Hangman/' }
 ];
 
 /* ===== 영역 3. 카드 하나 만들기 =====
